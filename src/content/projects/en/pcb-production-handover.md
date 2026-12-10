@@ -6,7 +6,7 @@ year: 2026
 role: Design and implementation
 stack: [Python, NiceGUI, python-docx, Altium Designer, Gerber, NC Drill, Claude Code, Codex]
 metric: { value: "5", label: "panel preparation stages with checklists" }
-order: 22
+order: 10
 ---
 
 ## Context

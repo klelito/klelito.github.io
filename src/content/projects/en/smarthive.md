@@ -5,8 +5,7 @@ kind: own
 year: 2019
 role: Personal project — end to end
 stack: [IoT, Sensors, Scale, Camera, Server]
-metric: { value: "Prototype", label: "hive data on the web and in an app" }
-order: 11
+order: 21
 ---
 
 ## Context

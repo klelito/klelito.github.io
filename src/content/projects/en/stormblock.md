@@ -5,8 +5,7 @@ kind: own
 year: 2021
 role: Personal project — end to end
 stack: [Electronics, Storm detection, Web app]
-metric: { value: "Prototype", label: "disconnecting devices during storms" }
-order: 10
+order: 20
 ---
 
 ## Context

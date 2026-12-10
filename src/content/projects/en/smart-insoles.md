@@ -6,8 +6,7 @@ year: 2020
 duration: 16 months
 role: Embedded Software Developer / PCB Designer
 stack: [C/C++, AVR, ESP, PlatformIO, Python, PCB, 3D printing]
-metric: { value: "AVR + ESP", label: "bare-metal firmware and PCB" }
-order: 5
+order: 19
 ---
 
 ## Context

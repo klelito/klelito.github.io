@@ -6,7 +6,7 @@ year: 2018
 role: Projekt własny — całość
 stack: [FPV, Transmisja obrazu, Druk 3D]
 metric: { value: "1. miejsce", label: "szkolny Piknik Naukowy" }
-order: 12
+order: 22
 ---
 
 ## Rozwiązanie

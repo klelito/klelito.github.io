@@ -9,7 +9,7 @@ metric: { value: "600+", label: "testów automatycznych" }
 results:
   - { value: "co 1 h", label: "sprawdzanie nowych wniosków w dni robocze" }
   - { value: "600+", label: "testów automatycznych" }
-order: 19
+order: 9
 ---
 
 ## Kontekst

@@ -42,7 +42,6 @@ const ICONS = [
               open <span class="mono palette-arg">{project.slug}</span>
               <span class="sr-only">: {project.data.title}</span>
             </span>
-            <kbd class="chip" aria-hidden="true">⌘{i + 1}</kbd>
           </a>
         </li>
       ))
@@ -144,10 +143,6 @@ const ICONS = [
     flex: 1;
     min-width: 0;
     overflow-wrap: anywhere;
-  }
-
-  .palette-row kbd {
-    flex: none;
   }
 
   .palette-hint {

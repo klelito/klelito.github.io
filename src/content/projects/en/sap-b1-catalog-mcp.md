@@ -10,7 +10,7 @@ results:
   - { value: "2,776", label: "tables in the database structure catalogue" }
   - { value: "779", label: "automated tests" }
   - { value: "0", label: "writes to the database — read-only" }
-order: 18
+order: 6
 ---
 
 ## Context

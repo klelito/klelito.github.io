@@ -5,8 +5,7 @@ kind: company
 year: 2023
 role: Projekt i implementacja
 stack: [ESP32, C/C++, Python, Tkinter]
-metric: { value: "ESP32", label: "sterowanie, pomiar i analiza danych" }
-order: 6
+order: 14
 ---
 
 ## Kontekst

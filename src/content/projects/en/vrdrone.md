@@ -6,7 +6,7 @@ year: 2018
 role: Personal project — end to end
 stack: [FPV, Video transmission, 3D printing]
 metric: { value: "1st place", label: "school science fair" }
-order: 12
+order: 22
 ---
 
 ## Solution

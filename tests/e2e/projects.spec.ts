@@ -16,8 +16,10 @@ test('company project card shows metric and kind, never a code link', async ({ p
   test.skip(!project, 'no featured company project in the content');
   await page.goto('/');
   const card = page.locator('section#projekty article').filter({ has: page.getByRole('heading', { name: project!.title, exact: true }) });
-  await expect(card).toContainText(project!.metric.value);
-  await expect(card).toContainText(project!.metric.label);
+  if (project!.metric) {
+    await expect(card).toContainText(project!.metric.value);
+    await expect(card).toContainText(project!.metric.label);
+  }
   await expect(card).toContainText(s['kind.company']);
   await expect(card.getByRole('link', { name: new RegExp(s['projects.code']) })).toHaveCount(0);
   await expect(card.getByRole('link', { name: new RegExp(s['projects.read']) })).toHaveAttribute('href', projectPath('pl', project!.slug));

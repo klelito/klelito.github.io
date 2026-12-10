@@ -20,7 +20,7 @@ const pl = {
   'hero.subtitle':
     'Elektronik i informatyk: B+R, diagnostyka i serwis elektroniki, projektowanie PCB i systemy wbudowane — a dziś także aplikacje i integracje z SAP Business One dla produkcji elektroniki.',
   'palette.query': 'case study',
-  'palette.hint': '↑↓ nawigacja · enter otwórz · esc zamknij',
+  'palette.hint': 'Wybierz projekt, aby przeczytać case study',
   'projects.title': 'Wybrane projekty',
   'projects.all': 'Zobacz wszystkie projekty',
   'projects.read': 'Czytaj case study',
@@ -86,7 +86,7 @@ const en: UiStrings = {
   'hero.subtitle':
     'Electronics and computer engineer: R&D, electronics diagnostics and repair, PCB design and embedded systems — and today also apps and SAP Business One integrations for electronics manufacturing.',
   'palette.query': 'case study',
-  'palette.hint': '↑↓ navigate · enter open · esc close',
+  'palette.hint': 'Pick a project to read its case study',
   'projects.title': 'Selected projects',
   'projects.all': 'See all projects',
   'projects.read': 'Read case study',
@@ -94,7 +94,7 @@ const en: UiStrings = {
   'projects.demo': 'Demo',
   'projects.listTitle': 'Projects',
   'projects.listLead': 'Case studies from manufacturing and personal projects.',
-  'kind.company': 'Client project · anonymized',
+  'kind.company': 'Company project · anonymized',
   'kind.own': 'Personal project',
   'experience.title': 'Experience',
   'experience.present': 'present',

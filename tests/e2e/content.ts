@@ -21,7 +21,7 @@ export interface ProjectData {
   duration?: string;
   role: string;
   stack: string[];
-  metric: ValueLabel;
+  metric?: ValueLabel;
   results?: ValueLabel[];
   links?: { repo?: string; demo?: string };
   featured?: boolean;

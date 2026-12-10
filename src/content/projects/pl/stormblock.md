@@ -5,8 +5,7 @@ kind: own
 year: 2021
 role: Projekt własny — całość
 stack: [Elektronika, Detekcja burz, Aplikacja webowa]
-metric: { value: "Prototyp", label: "odłączanie urządzeń przy burzy" }
-order: 10
+order: 20
 ---
 
 ## Kontekst

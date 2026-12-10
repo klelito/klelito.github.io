@@ -14,7 +14,8 @@ export const projectSchema = z
     duration: z.string().optional(),
     role: z.string(),
     stack: z.array(z.string()).min(1),
-    metric: valueLabel,
+    // Optional: leave it out when there is no measurable number — a label like "Prototype" is not a metric.
+    metric: valueLabel.optional(),
     results: z.array(valueLabel).min(1).max(3).optional(),
     links: z.object({ repo: z.url().optional(), demo: z.url().optional() }).optional(),
     featured: z.boolean().default(false),

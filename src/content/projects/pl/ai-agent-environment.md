@@ -1,12 +1,12 @@
 ---
 title: Środowisko pracy z agentami AI
-summary: Własne skille, wspólne zasady repozytoriów i bezpieczne granice dostępu, dzięki którym Claude Code i Codex rozwijają, wdrażają i kontrolują firmowe aplikacje w wielu równoległych sesjach.
+summary: Własne skille, wspólne zasady repozytoriów i granice dostępu dla Claude Code i Codex. Każda zmiana przechodzi przez gałąź, testy, mój przegląd i pull request, a agenci nie dostają haseł ani prawa zapisu w bazach produkcyjnych.
 kind: company
 year: 2026
 role: Projekt i utrzymanie środowiska
 stack: [Claude Code, Codex, T3 Code, Agent skills, MCP, Git worktrees, GitHub PRs, SSH, Python]
 metric: { value: "9", label: "własnych skilli dla Claude Code i Codex" }
-order: 21
+order: 11
 ---
 
 ## Kontekst
@@ -15,7 +15,7 @@ W firmie produkującej elektronikę rozwijam równolegle kilka aplikacji: platfo
 
 ## Rozwiązanie
 
-Każde repozytorium ma wspólny plik zasad dla Codex i Claude Code. Opisuje sposób pracy, polecenia testów, granice dostępu i ścieżkę wydania. Zmiany przechodzą przez specyfikację, plan, implementację w osobnych gałęziach i worktree, przegląd oraz pull request. Pracę prowadzę w wielu równoległych sesjach w T3 Code, łącząc modele różnych dostawców.
+Każde repozytorium ma wspólny plik zasad dla Codex i Claude Code. Opisuje sposób pracy, polecenia testów, granice dostępu i ścieżkę wydania. Zmiany przechodzą przez specyfikację, plan, implementację w osobnych gałęziach i worktree, przegląd oraz pull request. Za każdą zmianę odpowiadam ja: czytam diff, uruchamiam testy i dopiero wtedy zatwierdzam pull request. Pracuję w T3 Code z modelami różnych dostawców.
 
 Przygotowałem dziewięć własnych skilli:
 
@@ -34,5 +34,5 @@ Agenci pracują na tych samych zasadach w każdym projekcie, a powtarzalne zadan
 
 - projekt zasad pracy i granic dostępu agentów,
 - tworzenie i utrzymanie skilli dla Claude Code i Codex,
-- organizacja pracy w gałęziach, worktree i równoległych sesjach,
+- organizacja pracy w gałęziach i worktree,
 - przegląd i akceptacja zmian przed wydaniem.

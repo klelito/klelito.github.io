@@ -9,7 +9,7 @@ metric: { value: "On sale", label: "gesture-controlled accessory" }
 results:
   - { value: "2 / 4", label: "control channels across two versions" }
   - { value: "On sale", label: "device available to users" }
-order: 16
+order: 15
 ---
 
 ## Context

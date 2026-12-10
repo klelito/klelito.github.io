@@ -5,8 +5,7 @@ kind: company
 year: 2026
 role: Design and implementation
 stack: [Python, Django, PostgreSQL, Docker]
-metric: { value: "1", label: "shared view of team skills" }
-order: 8
+order: 13
 ---
 
 ## Context

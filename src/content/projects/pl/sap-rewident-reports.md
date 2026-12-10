@@ -6,7 +6,7 @@ year: 2026
 role: Tworzenie raportów i usprawnienia aplikacji
 stack: [VB.NET, WinForms, .NET Framework 4.0, SQL Server, ClosedXML, SAP Business One]
 metric: { value: "16 SQL", label: "skryptów raportowych w aplikacji" }
-order: 14
+order: 12
 ---
 
 ## Kontekst

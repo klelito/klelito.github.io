@@ -6,8 +6,7 @@ year: 2020
 duration: 16 miesięcy
 role: Programista systemów wbudowanych / projektant PCB
 stack: [C/C++, AVR, ESP, PlatformIO, Python, PCB, Druk 3D]
-metric: { value: "AVR + ESP", label: "firmware bare-metal i PCB" }
-order: 5
+order: 19
 ---
 
 ## Kontekst

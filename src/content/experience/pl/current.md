@@ -11,6 +11,6 @@ order: 1
 - Integruję aplikacje z SAP Business One i zewnętrznymi API; rozwijam analizę BOM, wsparcie przesunięć magazynowych ze skanerem DataMatrix, raporty i etykiety.
 - Opiekuję się serwerami produkcyjnymi i aplikacjami: wdrożeniami w Dockerze, aktualizacjami, wersjonowaniem wydań i kopiami zapasowymi.
 - Prowadzę projekty wykorzystujące AI, tworzę serwery MCP, skille i środowiska pracy agentów oraz rozwijam kompetencje we wdrażaniu tych rozwiązań.
-- Sprawnie pracuję z Codex i Claude Code w wielu równoległych sesjach, korzystając z Gita, gałęzi i opisanych zgłoszeń (issues).
+- Pracuję z Codex i Claude Code w kontrolowanym procesie: osobne gałęzie, testy automatyczne, mój przegląd każdej zmiany i pull request. Agenci nie dostają haseł ani prawa zapisu w bazach produkcyjnych.
 - Przygotowuję szablony i dokumentację techniczną wspierającą produkcję, wdrożenia i utrzymanie aplikacji.
 - Dobieram zamienniki komponentów elektronicznych na podstawie dokumentacji i wymagań układu.

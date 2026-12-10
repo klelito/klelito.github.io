@@ -5,10 +5,9 @@ kind: own
 year: 2026
 role: Academic project — implementation
 stack: [C++, SDL, CMake]
-metric: { value: "4/8-bit", label: "custom image file format" }
 links:
   repo: https://github.com/klelito/GK_Projekt-master
-order: 9
+order: 18
 ---
 
 ## Context

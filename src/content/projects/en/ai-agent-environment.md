@@ -1,12 +1,12 @@
 ---
 title: A working environment for AI agents
-summary: Custom skills, shared repository rules and safe access boundaries that let Claude Code and Codex develop, deploy and check company applications across many parallel sessions.
+summary: Custom skills, shared repository rules and access boundaries for Claude Code and Codex. Every change goes through a branch, tests, my review and a pull request, and agents never get passwords or write access to production databases.
 kind: company
 year: 2026
 role: Design and upkeep of the environment
 stack: [Claude Code, Codex, T3 Code, Agent skills, MCP, Git worktrees, GitHub PRs, SSH, Python]
 metric: { value: "9", label: "custom skills for Claude Code and Codex" }
-order: 21
+order: 11
 ---
 
 ## Context
@@ -15,7 +15,7 @@ At an electronics manufacturer I develop several applications in parallel: the t
 
 ## Solution
 
-Every repository has a shared rules file for Codex and Claude Code. It describes how to work, the test commands, access boundaries and the release path. Changes go through a specification, a plan, implementation on separate branches and worktrees, review and a pull request. I run the work in many parallel sessions in T3 Code, combining models from different providers.
+Every repository has a shared rules file for Codex and Claude Code. It describes how to work, the test commands, access boundaries and the release path. Changes go through a specification, a plan, implementation on separate branches and worktrees, review and a pull request. I am responsible for every change: I read the diff, run the tests and only then approve the pull request. I work in T3 Code with models from different providers.
 
 I built nine custom skills:
 
@@ -34,5 +34,5 @@ Agents follow the same rules in every project, and repetitive tasks have documen
 
 - designing the working rules and access boundaries for agents,
 - building and maintaining skills for Claude Code and Codex,
-- organising work in branches, worktrees and parallel sessions,
+- organising work in branches and worktrees,
 - reviewing and approving changes before release.

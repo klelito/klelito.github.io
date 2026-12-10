@@ -5,8 +5,7 @@ kind: company
 year: 2026
 role: Projekt i implementacja
 stack: [Python, Django, PostgreSQL, Docker]
-metric: { value: "1", label: "wspólny widok kompetencji zespołu" }
-order: 8
+order: 13
 ---
 
 ## Kontekst

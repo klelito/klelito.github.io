@@ -5,7 +5,6 @@ kind: own
 year: 2024
 role: Independent radio-link and transmitter design
 stack: [Microchip HCS, KeeLoq, RF, Electronics, Transmitter design]
-metric: { value: "KeeLoq", label: "rolling code between remote and receiver" }
 order: 17
 ---
 

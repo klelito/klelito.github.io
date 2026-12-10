@@ -10,7 +10,7 @@ results:
   - { value: "2 776", label: "tabel w katalogu struktury bazy" }
   - { value: "779", label: "testów automatycznych" }
   - { value: "0", label: "zapisów do bazy — wyłącznie odczyt" }
-order: 18
+order: 6
 ---
 
 ## Kontekst

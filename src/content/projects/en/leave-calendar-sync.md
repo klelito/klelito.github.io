@@ -9,7 +9,7 @@ metric: { value: "600+", label: "automated tests" }
 results:
   - { value: "every 1 h", label: "check for new requests on working days" }
   - { value: "600+", label: "automated tests" }
-order: 19
+order: 9
 ---
 
 ## Context

@@ -6,7 +6,7 @@ year: 2026
 role: Rozwój i usprawnienia istniejącej aplikacji
 stack: [VB.NET, WinForms, .NET Framework 4.8, SQL Server, SAP Business One, ZPL, Docker, GitHub Actions, Claude Code, Codex]
 metric: { value: "51", label: "zgłoszeń z analizy przejętego kodu" }
-order: 13
+order: 7
 ---
 
 ## Kontekst

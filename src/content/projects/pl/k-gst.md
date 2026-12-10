@@ -9,7 +9,7 @@ metric: { value: "W sprzedaży", label: "akcesorium sterowane gestami" }
 results:
   - { value: "2 / 4", label: "kanały sterowania w dwóch wersjach" }
   - { value: "W sprzedaży", label: "urządzenie dostępne dla użytkowników" }
-order: 16
+order: 15
 ---
 
 ## Kontekst

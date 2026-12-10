@@ -6,7 +6,7 @@ year: 2026
 role: Development and improvements to an existing application
 stack: [VB.NET, WinForms, .NET Framework 4.8, SQL Server, SAP Business One, ZPL, Docker, GitHub Actions, Claude Code, Codex]
 metric: { value: "51", label: "issues from analysing the inherited code" }
-order: 13
+order: 7
 ---
 
 ## Context

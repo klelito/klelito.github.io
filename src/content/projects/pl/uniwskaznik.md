@@ -5,8 +5,7 @@ kind: company
 year: 2024
 role: Schemat, PCB, firmware i kalibracja
 stack: [C/C++, Arduino, AVR, ATmega328PB, MCP4726, I2C, EEPROM, PCB]
-metric: { value: "ADC → DAC", label: "dopasowanie sygnału wskaźnika paliwa" }
-order: 15
+order: 16
 ---
 
 ## Kontekst

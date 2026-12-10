@@ -6,7 +6,7 @@ year: 2026
 role: Report development and application improvements
 stack: [VB.NET, WinForms, .NET Framework 4.0, SQL Server, ClosedXML, SAP Business One]
 metric: { value: "16 SQL", label: "report scripts in the application" }
-order: 14
+order: 12
 ---
 
 ## Context

@@ -5,8 +5,7 @@ kind: own
 year: 2019
 role: Projekt własny — całość
 stack: [IoT, Czujniki, Waga, Kamera, Serwer]
-metric: { value: "Prototyp", label: "dane z ula w WWW i aplikacji" }
-order: 11
+order: 21
 ---
 
 ## Kontekst

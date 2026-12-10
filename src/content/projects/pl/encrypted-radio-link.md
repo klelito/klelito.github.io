@@ -5,7 +5,6 @@ kind: own
 year: 2024
 role: Samodzielne opracowanie połączenia i nadajnika
 stack: [Microchip HCS, KeeLoq, RF, Elektronika, Projekt nadajnika]
-metric: { value: "KeeLoq", label: "kod zmienny komend pilot–odbiornik" }
 order: 17
 ---
 

@@ -6,7 +6,7 @@ year: 2026
 role: Development, deployments and maintenance
 stack: [PHP, JavaScript, MariaDB, Rukovoditel, Docker, nginx, PowerShell, GPG]
 metric: { value: "19", label: "releases in seven weeks (2.0–2.9.5)" }
-order: 7
+order: 5
 ---
 
 ## Context

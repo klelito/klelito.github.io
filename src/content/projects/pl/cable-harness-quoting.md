@@ -5,11 +5,9 @@ kind: company
 year: 2026
 role: Projekt i implementacja
 stack: [Python, FastAPI, Tesseract OCR, PyMuPDF, Claude API, OpenAI API, PostgreSQL, Docker]
-metric: { value: "PDF → XLSX", label: "od rysunku wiązki do listy materiałowej" }
 results:
-  - { value: "PDF → XLSX", label: "od rysunku wiązki do listy materiałowej" }
   - { value: "2", label: "dostawców AI z przełączeniem awaryjnym" }
-order: 20
+order: 8
 ---
 
 ## Kontekst

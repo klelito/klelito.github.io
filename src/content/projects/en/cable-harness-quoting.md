@@ -5,11 +5,9 @@ kind: company
 year: 2026
 role: Design and implementation
 stack: [Python, FastAPI, Tesseract OCR, PyMuPDF, Claude API, OpenAI API, PostgreSQL, Docker]
-metric: { value: "PDF → XLSX", label: "from a harness drawing to a bill of materials" }
 results:
-  - { value: "PDF → XLSX", label: "from a harness drawing to a bill of materials" }
   - { value: "2", label: "AI providers with failover" }
-order: 20
+order: 8
 ---
 
 ## Context

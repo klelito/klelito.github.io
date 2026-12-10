@@ -5,8 +5,7 @@ kind: company
 year: 2024
 role: Schematic, PCB, firmware and calibration
 stack: [C/C++, Arduino, AVR, ATmega328PB, MCP4726, I2C, EEPROM, PCB]
-metric: { value: "ADC → DAC", label: "signal adaptation for the fuel gauge" }
-order: 15
+order: 16
 ---
 
 ## Context
